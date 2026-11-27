@@ -1,0 +1,14 @@
+{
+  "name": "ing-cubides",
+  "description": "Skills para Claude del Ing. Cubides (TikTok @inge_cubides)",
+  "owner": {
+    "name": "Ing. Cubides"
+  },
+  "plugins": [
+    {
+      "name": "circuitos",
+      "source": "./plugins/circuitos",
+      "description": "Resuelve circuitos eléctricos y electrónicos paso a paso desde una foto o descripción"
+    }
+  ]
+}

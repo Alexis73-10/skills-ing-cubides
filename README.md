@@ -16,12 +16,34 @@ Sirve para DC, AC con fasores, transitorios RC/RL/RLC, fuentes dependientes, amp
 
 ## Cómo instalarla
 
+### En Claude Code (lo más fácil)
+
+Pégale a Claude Code este link y dile "instálame esta skill":
+
+```
+https://github.com/Alexis73-10/skills-ing-cubides
+```
+
+O instálala tú mismo con estos dos comandos dentro de Claude Code:
+
+```
+/plugin marketplace add Alexis73-10/skills-ing-cubides
+/plugin install circuitos@ing-cubides
+```
+
+### En claude.ai o la app de Claude
+
 1. Descarga `analisis-circuitos.zip` de este repositorio (clic en el archivo › botón de descarga).
-2. Entra a Claude (claude.ai o la app de escritorio).
-3. Ve a Personalizar › Habilidades, toca el "+", luego "Crear habilidad" › "Cargar una habilidad".
-4. Sube el .zip sin descomprimirlo y deja la skill activada.
+2. Ve a Personalizar › Habilidades, toca el "+", luego "Crear habilidad" › "Cargar una habilidad".
+3. Sube el .zip sin descomprimirlo y deja la skill activada.
 
 Necesitas un plan de Claude con ejecución de código activada (Pro, Max, Team o Enterprise).
+
+## Qué hay en el repositorio
+
+- `plugins/circuitos/skills/analisis-circuitos/`: la skill (SKILL.md, scripts y referencias).
+- `analisis-circuitos.zip`: la misma skill empaquetada para subirla a claude.ai.
+- `.claude-plugin/marketplace.json`: permite instalarla en Claude Code con `/plugin`.
 
 ## Cómo usarla
 

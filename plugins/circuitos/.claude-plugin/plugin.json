@@ -1,0 +1,8 @@
+{
+  "name": "circuitos",
+  "description": "Resuelve circuitos eléctricos y electrónicos paso a paso desde una foto o descripción: reconstruye el circuito, elige el método con menos ecuaciones y verifica.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Ing. Cubides"
+  }
+}
